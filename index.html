@@ -4,9 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Color Tube Sort — Relaxing Water Sort Puzzle | AuraMinds Studio</title>
+  <link rel="icon" type="image/png" href="icon.png" />
   <meta name="description" content="Play Color Tube Sort on Android — a relaxing water sort puzzle game with 50+ fruit & flower tube shapes, smooth animations, calming sounds, and global leaderboards." />
   <meta property="og:title" content="Color Tube Sort — Relaxing Water Sort Puzzle" />
   <meta property="og:description" content="Pour, match, and sort colorful liquids across 50+ fruit & flower tube shapes. Free to play on Google Play!" />
+  <meta property="og:image" content="https://khushal-ambaliya.github.io/color-tube-sort/icon.png" />
   <meta property="og:type" content="website" />
   <style>
     * {
@@ -67,12 +69,16 @@
       height: 104px;
       margin: 0 auto 18px;
       border-radius: 24px;
-      background: linear-gradient(145deg, #1d4ed8 0%, #6d28d9 100%);
+      overflow: hidden;
       border: 2px solid rgba(255, 255, 255, 0.28);
-      display: flex;
-      align-items: center;
-      justify-content: center;
       box-shadow: 0 12px 30px rgba(56, 189, 248, 0.32);
+    }
+
+    .app-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .studio-pill {
@@ -230,25 +236,8 @@
 <body>
   <main class="container">
     <section class="hero">
-      <div class="app-icon" aria-hidden="true">
-        <svg width="68" height="68" viewBox="0 0 68 68" fill="none">
-          <!-- Left tube -->
-          <rect x="8" y="18" width="14" height="38" rx="7" fill="rgba(255,255,255,0.16)" stroke="#e0f2fe" stroke-width="2.2"/>
-          <rect x="10" y="42" width="10" height="12" rx="4" fill="#ef4444"/>
-          <rect x="10" y="31" width="10" height="11" fill="#facc15"/>
-          <rect x="6.5" y="15" width="17" height="4" rx="2" fill="#e0f2fe"/>
-          <!-- Middle tube -->
-          <rect x="27" y="10" width="14" height="46" rx="7" fill="rgba(255,255,255,0.16)" stroke="#e0f2fe" stroke-width="2.2"/>
-          <rect x="29" y="41" width="10" height="13" rx="4" fill="#22c55e"/>
-          <rect x="29" y="29" width="10" height="12" fill="#38bdf8"/>
-          <rect x="29" y="19" width="10" height="10" fill="#a855f7"/>
-          <rect x="25.5" y="7" width="17" height="4" rx="2" fill="#e0f2fe"/>
-          <!-- Right tube -->
-          <rect x="46" y="18" width="14" height="38" rx="7" fill="rgba(255,255,255,0.16)" stroke="#e0f2fe" stroke-width="2.2"/>
-          <rect x="48" y="41" width="10" height="13" rx="4" fill="#f97316"/>
-          <rect x="48" y="30" width="10" height="11" fill="#ec4899"/>
-          <rect x="44.5" y="15" width="17" height="4" rx="2" fill="#e0f2fe"/>
-        </svg>
+      <div class="app-icon">
+        <img src="icon.png" alt="Color Tube Sort Logo" />
       </div>
 
       <span class="studio-pill">AuraMinds Studio</span>
